@@ -45,7 +45,7 @@
 		"zod": "^4.6.7"
 	},
 	"devDependencies": {
-		"@biomejs/biome": "^2.6.8",
+		"@biomejs/biome": "^2.6.9",
 		"@github/local-action": "^7.0.1",
 		"@jest/globals": "^30.5.2",
 		"@rollup/plugin-commonjs": "^29.0.3",
@@ -53,10 +53,10 @@
 		"@rollup/plugin-swc": "^0.4.1",
 		"@swc/core": "^1.16.22",
 		"@swc/jest": "^0.2.39",
-		"@types/node": "^26.6.6",
+		"@types/node": "^26.6.11",
 		"jest": "^30.5.2",
 		"make-coverage-badge": "^1.2.0",
-		"rollup": "^4.68.3",
+		"rollup": "^4.68.9",
 		"typescript": "^7.0.2"
 	},
 	"optionalDependencies": {
